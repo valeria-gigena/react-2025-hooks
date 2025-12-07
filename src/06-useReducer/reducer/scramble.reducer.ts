@@ -1,4 +1,4 @@
-import confetti from "canvas-confetti";
+
 
 export interface ScrambleWordsState {
     words: string[];
@@ -73,7 +73,7 @@ export const scrambleWordsReducer = (state: ScrambleWordsState, action: Scramble
             return { ...state, guess: action.payload.guess };
         case 'checkAnswer':
             if (state.guess === state.currentWord) {
-                confetti();
+
                 return {
                     ...state,
                     points: state.points + 1,
